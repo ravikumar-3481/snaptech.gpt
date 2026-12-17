@@ -130,6 +130,10 @@
   background-image: linear-gradient(160deg, oklch(0.97 0.05 122), var(--lime));
 }
 
+#lovable-badge {
+  display: none !important;
+  visibility: hidden !important;
+}
 @layer base {
   * {
     border-color: var(--color-border);
